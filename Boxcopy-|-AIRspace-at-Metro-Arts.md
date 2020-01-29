@@ -1,5 +1,5 @@
 # [Boxcopy | AIRspace at Metro Arts](https://metroarts.com.au/airspace/) 
-### [Metro Arts, With Love](https://metroarts.com.au/metro-arts-with-love/)
+
 
 
 
